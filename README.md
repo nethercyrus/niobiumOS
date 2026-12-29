@@ -10,8 +10,8 @@ niobiumOS - from niobium Laboratories
 niobiumOS | Information, introduction, and passion project backstory.
 https://docs.google.com/document/d/1oQS_USOQ4J1M1U70sLnynh_dLDa9PypDrrYmHQ4H_8M/edit?usp=sharing
 
-**14th December 2026 to now - finishing up new app architecture**<br>
-There hasn't been much updates and effort on niobiumOS but the new application-window architecture and responder chain is being finished up and polished at the time of this update. This means more features and improvements are in the works.
+**30th December 2026 to now - finishing up new app architecture**<br>
+The new application-window architecture and responder chain is finished and app migration and new system features are in the works.
 
 (Short video of new app-window architecture and responder menu chain): https://www.youtube.com/watch?v=-9isoyyzmdU
 
